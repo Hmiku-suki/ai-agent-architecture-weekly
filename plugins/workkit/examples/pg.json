@@ -1,0 +1,5 @@
+[{"Plan":{"Node Type":"Nested Loop","Plan Rows":1000,"Actual Rows":40000,"Actual Loops":1,"Actual Total Time":212,
+  "Plans":[
+    {"Node Type":"Seq Scan","Relation Name":"EXAMPLE_PRIVATE","Plan Rows":100,"Actual Rows":100,"Actual Loops":1,"Actual Total Time":1},
+    {"Node Type":"CTE Scan","CTE Name":"demo","Filter":"EXAMPLE_PRIVATE","Plan Rows":10,"Actual Rows":400,"Actual Loops":100,"Actual Total Time":1.9,"Rows Removed by Filter":1200,"Temp Read Blocks":44}
+  ]},"Execution Time":219}]

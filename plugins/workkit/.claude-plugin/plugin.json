@@ -1,0 +1,5 @@
+{
+  "name": "workkit",
+  "version": "1.0.0",
+  "description": "Six manual engineering workflows with local Terraform, PostgreSQL and JUnit summaries. No extra API keys."
+}

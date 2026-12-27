@@ -2,6 +2,28 @@
 
 每周五更新，按日本时间标注期次。每期从论文、开源版本和工程实践中选取能影响架构决策的证据，说明适用条件、技术局限，以及如何用小规模实验验证。
 
+## Claude Code 工作工具
+
+[安装 WorkKit 与查看示例](tools/README.md) · [插件源码](plugins/workkit) · [本地测试](tests/test_workkit.py)
+
+用现有 Claude Code 登录即可，无需另配 API Key。首次体验可运行 `/workkit:cases demo`。本地脚本也可独立使用。
+
+```shell
+claude plugin marketplace add Hmiku-suki/ai-agent-architecture-weekly
+claude plugin install workkit@agent-architecture-weekly --scope user
+```
+
+| 在 Claude Code 里输入 | 适用场景 |
+| --- | --- |
+| `/workkit:review staged` | 提交前检查 Spring 事务、MyBatis 查询、任务重试 |
+| `/workkit:cases demo` | 从需求生成验收矩阵，找出自测遗漏 |
+| `/workkit:oncall demo` | 整理夜间作业异常，起草日文初報 |
+| `/workkit:tests build/test-results/test` | 汇总 Gradle 的 JUnit 报告 |
+| `/workkit:plan demo` | 核查 Terraform 资源变更与替换顺序 |
+| `/workkit:pg demo` | 识别 PostgreSQL 执行计划中的重复扫描与估算偏差 |
+
+重新启动 Claude Code 后使用。后三项的文件解析需要 Python 3，示例数据均为虚构。请遵守所在组织的插件和数据处理规定。
+
 ## 历期周报
 
 | 期次 | 主题 | 阅读入口 |

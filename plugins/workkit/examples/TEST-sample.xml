@@ -1,0 +1,7 @@
+<testsuite name="Demo" tests="4" failures="1" errors="1" skipped="1">
+  <testcase classname="ExportTest" name="first"/>
+  <testcase classname="ExportTest" name="retry"><failure type="java.lang.AssertionError" message="EXAMPLE_PRIVATE">at demo.ExportTest</failure></testcase>
+  <testcase classname="ExportTest" name="setup"><error type="java.net.SocketTimeoutException">EXAMPLE_PRIVATE</error></testcase>
+  <testcase classname="ExportTest" name="distributed"><skipped/></testcase>
+  <system-out>EXAMPLE_PRIVATE</system-out>
+</testsuite>
