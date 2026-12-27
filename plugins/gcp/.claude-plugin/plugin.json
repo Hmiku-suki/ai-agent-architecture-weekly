@@ -1,0 +1,8 @@
+{
+  "name": "gcp",
+  "version": "1.0.0",
+  "description": "GCP AI 基盘设计评审、日文指摘表、流程图与资源图、Terraform 实现与测试、资产对照。",
+  "author": {
+    "name": "Hmiku-suki"
+  }
+}

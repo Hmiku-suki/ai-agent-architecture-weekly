@@ -2,7 +2,7 @@
 
 [返回周报](../README.md) · [WorkKit 源码](../plugins/workkit) · [模拟输入](../plugins/workkit/examples) · [四个现成工具](#四个现成工具)
 
-**GCP AI 基盘构筑**　[设计书审查、流程图、资源图和 Terraform 工具箱](gcp-ai-infra.md) 提供云端与本地工具选型、安装命令、日文指摘表和可复制的评审指令。
+**GCP AI 基盘构筑**　[一键安装八个 GCP Skills](../plugins/gcp/README.md) · [设计书审查、流程图、资源图和 Terraform 工具箱](gcp-ai-infra.md) 提供云端与本地工具选型、安装命令、日文指摘表和可复制的评审指令。
 
 **从最常做的事开始。** 写代码前跑 `/workkit:cases`，提交前跑 `/workkit:review staged`。如果你在值班，直接用 `/workkit:oncall`。这三个命令不依赖 Python。插件沿用 Claude Code 当前的登录方式与额度，不创建 API Key，不启动 MCP，不注册 hooks，不预授予工具权限。
 

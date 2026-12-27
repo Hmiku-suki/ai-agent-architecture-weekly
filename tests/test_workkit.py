@@ -28,7 +28,7 @@ class WorkKitTests(unittest.TestCase):
 
     def test_catalog(self):
         store = json.loads((ROOT / ".claude-plugin/marketplace.json").read_text("utf-8"))
-        entry, = store["plugins"]
+        entry, = [p for p in store["plugins"] if p["name"] == "workkit"]
         self.assertEqual((ROOT / entry["source"]).resolve(), PLUGIN)
         manifest = json.loads((PLUGIN / ".claude-plugin/plugin.json").read_text("utf-8"))
         self.assertEqual(entry["name"], manifest["name"])

@@ -1,0 +1,16 @@
+{
+  "title":"推論リクエスト · FLOW-3",
+  "nodes":[
+    ["in","リクエスト受信",0,0,"service"],
+    ["ok","入力は正常か",1,0,"decision"],
+    ["bad","400 入力エラー",1,1,"end"],
+    ["ai","Vertex AI 推論",2,0,"service"],
+    ["timeout","タイムアウトか",3,0,"decision"],
+    ["error","504 時間切れ",3,1,"end"],
+    ["done","200 結果を返す",4,0,"end"]
+  ],
+  "edges":[
+    ["in","ok","","flow"],["ok","bad","いいえ","flow"],["ok","ai","はい","flow"],
+    ["ai","timeout","","flow"],["timeout","error","はい","flow"],["timeout","done","いいえ","flow"]
+  ]
+}

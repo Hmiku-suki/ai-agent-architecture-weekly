@@ -1,0 +1,13 @@
+# Synthetic fragment for review only. Not a deployable root module.
+resource "google_compute_subnetwork" "ai" {
+  project       = "demo-host"
+  network       = "demo-net"
+  name          = "ai-dev"
+  ip_cidr_range = "10.0.1.0/24"
+  region        = "us-central1"
+}
+resource "google_project_iam_member" "reader" {
+  project = "demo-service"
+  member  = "serviceAccount:runtime@demo-service.iam.gserviceaccount.com"
+  role    = "roles/storage.objectViewer"
+}

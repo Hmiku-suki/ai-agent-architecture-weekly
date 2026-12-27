@@ -2,6 +2,18 @@
 
 每周五更新，按日本时间标注期次。每期从论文、开源版本和工程实践中选取能影响架构决策的证据，说明适用条件、技术局限，以及如何用小规模实验验证。
 
+## GCP AI Infra · Claude Code
+
+[八个命令与可选连接](plugins/gcp/README.md) · [Google 与 HashiCorp 等工具选型](tools/gcp-ai-infra.md)
+
+在 Claude Code 中粘贴下面一行，安装设计审查、流程图、资源图、Terraform 与资产比对工具。
+
+```text
+/plugin install gcp --marketplace Hmiku-suki/ai-agent-architecture-weekly
+```
+
+运行 `/reload-plugins` 后在空目录试用 `/gcp:start demo`。已有 WorkKit 但找不到新插件时请先[刷新市场](plugins/gcp/README.md#安装和更新)。生成原生 draw.io 文件需 Python 3.9+。
+
 ## Claude Code 工作工具
 
 [安装 WorkKit 与查看示例](tools/README.md) · [插件源码](plugins/workkit) · [本地测试](tests/test_workkit.py)

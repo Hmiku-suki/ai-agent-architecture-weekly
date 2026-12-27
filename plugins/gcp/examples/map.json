@@ -1,0 +1,14 @@
+{
+  "title":"設計案 · NET-1 / IAM-2 / FLOW-3",
+  "nodes":[
+    ["subnet","Host · 東京サブネット",0,0,"network"],
+    ["svc","Service · Cloud Run",1,0,"service"],
+    ["sa","Service · 実行 SA",1,1,"identity"],
+    ["model","Vertex AI",2,0,"service"],
+    ["bucket","入力バケット",2,1,"data"]
+  ],
+  "edges":[
+    ["svc","subnet","NET-1 接続要件","ref"],["svc","model","FLOW-3 推論","flow"],
+    ["sa","bucket","IAM-2 読み取り要件","iam"]
+  ]
+}

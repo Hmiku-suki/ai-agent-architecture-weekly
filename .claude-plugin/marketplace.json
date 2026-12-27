@@ -1,11 +1,19 @@
 {
   "name": "agent-architecture-weekly",
-  "owner": {"name": "Hmiku-suki"},
+  "owner": {
+    "name": "Hmiku-suki"
+  },
   "plugins": [
     {
       "name": "workkit",
       "source": "./plugins/workkit",
       "description": "按需审查代码与验收用例，整理值班交接，在本地汇总 Terraform、PostgreSQL 和 JUnit 结果。"
+    },
+    {
+      "name": "gcp",
+      "source": "./plugins/gcp",
+      "description": "GCP AI 基盘设计评审、日文指摘表、流程图与资源图、Terraform 实现与测试、资产对照。"
     }
-  ]
+  ],
+  "description": "AI Agent 架构周报的 Claude Code 工具集，包含 GCP 基盘与日常工程工作流。"
 }

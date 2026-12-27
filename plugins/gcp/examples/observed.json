@@ -1,0 +1,4 @@
+[
+  {"name":"//compute.googleapis.com/projects/demo-host/regions/us-central1/subnetworks/ai-dev"},
+  {"name":"//storage.googleapis.com/demo-input","location":"ASIA-NORTHEAST1"}
+]

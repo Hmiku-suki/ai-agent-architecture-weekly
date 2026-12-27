@@ -1,0 +1,10 @@
+{
+  "format_version": "1.2",
+  "errored": false,
+  "complete": true,
+  "resource_changes": [
+    {"type":"google_sql_database_instance","address":"google_sql_database_instance.example","change":{"actions":["delete","create"],"before":{"name":"EXAMPLE_PRIVATE"},"after":{"name":"new"}}},
+    {"type":"google_project_iam_member","address":"google_project_iam_member.viewer","change":{"actions":["create"]}},
+    {"type":"google_compute_network","address":"google_compute_network.default","change":{"actions":["no-op"]}}
+  ]
+}
